@@ -4,39 +4,34 @@
 
 <p align="center">I’m a developer in Chennai. I build language runtimes, Tamil OCR and speech tools, and software that stays in the browser. Lately I’ve been writing courses you can open in a tab.</p>
 
-### Runtimes and OCR
+### Projects
 
-<p><a href="https://github.com/kishorek/bloodonnx"><picture><source media="(max-width: 368px)" srcset="assets/bloodonnx-xs.svg"><source media="(max-width: 500px), (min-width: 680px) and (max-width: 799px)" srcset="assets/bloodonnx-sm.svg"><source media="(min-width: 800px) and (max-width: 910px), (min-width: 1150px) and (max-width: 1260px)" srcset="assets/bloodonnx-md.svg"><img src="assets/bloodonnx.svg" alt="bloodonnx — An ONNX runtime in pure Blood, for OCR."></picture></a></p>
-
-<p><a href="https://github.com/kishorek/hemoglyph"><picture><source media="(max-width: 368px)" srcset="assets/hemoglyph-xs.svg"><source media="(max-width: 500px), (min-width: 680px) and (max-width: 799px)" srcset="assets/hemoglyph-sm.svg"><source media="(min-width: 800px) and (max-width: 910px), (min-width: 1150px) and (max-width: 1260px)" srcset="assets/hemoglyph-md.svg"><img src="assets/hemoglyph.svg" alt="Hemoglyph — English and Tamil OCR in the browser."></picture></a>&#8288;<a href="https://kishorek.github.io/hemoglyph/"><picture><source media="(max-width: 368px)" srcset="assets/button-live-xs.svg"><source media="(max-width: 500px), (min-width: 680px) and (max-width: 799px)" srcset="assets/button-live-sm.svg"><source media="(min-width: 800px) and (max-width: 910px), (min-width: 1150px) and (max-width: 1260px)" srcset="assets/button-live-md.svg"><img src="assets/button-live.svg" alt="Try it live"></picture></a></p>
-
-<p><a href="https://github.com/kishorek/awesome-blood"><picture><source media="(max-width: 368px)" srcset="assets/awesome-xs.svg"><source media="(max-width: 500px), (min-width: 680px) and (max-width: 799px)" srcset="assets/awesome-sm.svg"><source media="(min-width: 800px) and (max-width: 910px), (min-width: 1150px) and (max-width: 1260px)" srcset="assets/awesome-md.svg"><img src="assets/awesome.svg" alt="Awesome Blood — Apps, libraries, and tools in Blood."></picture></a></p>
-
-### Speech and media
-
-<p><a href="https://github.com/kishorek/tamil-tts-comparison"><picture><source media="(max-width: 368px)" srcset="assets/tts-xs.svg"><source media="(max-width: 500px), (min-width: 680px) and (max-width: 799px)" srcset="assets/tts-sm.svg"><source media="(min-width: 800px) and (max-width: 910px), (min-width: 1150px) and (max-width: 1260px)" srcset="assets/tts-md.svg"><img src="assets/tts.svg" alt="Tamil TTS — Five Tamil voices, side by side."></picture></a>&#8288;<a href="https://kishorek.github.io/tamil-tts-comparison/"><picture><source media="(max-width: 368px)" srcset="assets/button-live-xs.svg"><source media="(max-width: 500px), (min-width: 680px) and (max-width: 799px)" srcset="assets/button-live-sm.svg"><source media="(min-width: 800px) and (max-width: 910px), (min-width: 1150px) and (max-width: 1260px)" srcset="assets/button-live-md.svg"><img src="assets/button-live.svg" alt="Try it live"></picture></a></p>
-
-<p><a href="https://github.com/kishorek/ai-video-library"><picture><source media="(max-width: 368px)" srcset="assets/video-xs.svg"><source media="(max-width: 500px), (min-width: 680px) and (max-width: 799px)" srcset="assets/video-sm.svg"><source media="(min-width: 800px) and (max-width: 910px), (min-width: 1150px) and (max-width: 1260px)" srcset="assets/video-md.svg"><img src="assets/video.svg" alt="AI Video Library — Captions, themes, and music for video."></picture></a></p>
-
-<p><a href="https://github.com/kishorek/offline-tools"><picture><source media="(max-width: 368px)" srcset="assets/offline-xs.svg"><source media="(max-width: 500px), (min-width: 680px) and (max-width: 799px)" srcset="assets/offline-sm.svg"><source media="(min-width: 800px) and (max-width: 910px), (min-width: 1150px) and (max-width: 1260px)" srcset="assets/offline-md.svg"><img src="assets/offline.svg" alt="Offline Tools — Media tools. Files stay in the tab."></picture></a>&#8288;<a href="https://kishorek.github.io/offline-tools/"><picture><source media="(max-width: 368px)" srcset="assets/button-live-xs.svg"><source media="(max-width: 500px), (min-width: 680px) and (max-width: 799px)" srcset="assets/button-live-sm.svg"><source media="(min-width: 800px) and (max-width: 910px), (min-width: 1150px) and (max-width: 1260px)" srcset="assets/button-live-md.svg"><img src="assets/button-live.svg" alt="Try it live"></picture></a></p>
-
-### Tools
-
-<p><a href="https://github.com/kishorek/run.sh"><picture><source media="(max-width: 368px)" srcset="assets/terminal-xs.svg"><source media="(max-width: 500px), (min-width: 680px) and (max-width: 799px)" srcset="assets/terminal-sm.svg"><source media="(min-width: 800px) and (max-width: 910px), (min-width: 1150px) and (max-width: 1260px)" srcset="assets/terminal-md.svg"><img src="assets/terminal.svg" alt="run.sh — Start, stop, and restart local services."></picture></a></p>
-
-<p><a href="https://github.com/kishorek/lan-utils"><picture><source media="(max-width: 368px)" srcset="assets/lan-xs.svg"><source media="(max-width: 500px), (min-width: 680px) and (max-width: 799px)" srcset="assets/lan-sm.svg"><source media="(min-width: 800px) and (max-width: 910px), (min-width: 1150px) and (max-width: 1260px)" srcset="assets/lan-md.svg"><img src="assets/lan.svg" alt="LAN Utils — Chat across the local network."></picture></a>&#8288;<a href="https://kishorek.github.io/lan-utils/"><picture><source media="(max-width: 368px)" srcset="assets/button-live-xs.svg"><source media="(max-width: 500px), (min-width: 680px) and (max-width: 799px)" srcset="assets/button-live-sm.svg"><source media="(min-width: 800px) and (max-width: 910px), (min-width: 1150px) and (max-width: 1260px)" srcset="assets/button-live-md.svg"><img src="assets/button-live.svg" alt="Try it live"></picture></a></p>
-
-<p><a href="https://github.com/kishorek/obd.md"><picture><source media="(max-width: 368px)" srcset="assets/obd-xs.svg"><source media="(max-width: 500px), (min-width: 680px) and (max-width: 799px)" srcset="assets/obd-sm.svg"><source media="(min-width: 800px) and (max-width: 910px), (min-width: 1150px) and (max-width: 1260px)" srcset="assets/obd-md.svg"><img src="assets/obd.svg" alt="obd.md — Car diagnostics, written as Markdown."></picture></a></p>
-
-<p><a href="https://github.com/kishorek/comparesv"><picture><source media="(max-width: 368px)" srcset="assets/csv-xs.svg"><source media="(max-width: 500px), (min-width: 680px) and (max-width: 799px)" srcset="assets/csv-sm.svg"><source media="(min-width: 800px) and (max-width: 910px), (min-width: 1150px) and (max-width: 1260px)" srcset="assets/csv-md.svg"><img src="assets/csv.svg" alt="comparesv — Compare two CSV files."></picture></a></p>
-
-### Teaching and models
-
-<p><a href="https://github.com/kishorek/js-tutorial"><picture><source media="(max-width: 368px)" srcset="assets/js-xs.svg"><source media="(max-width: 500px), (min-width: 680px) and (max-width: 799px)" srcset="assets/js-sm.svg"><source media="(min-width: 800px) and (max-width: 910px), (min-width: 1150px) and (max-width: 1260px)" srcset="assets/js-md.svg"><img src="assets/js.svg" alt="JS Tutorial — A bilingual guide to HTML, CSS, and JS."></picture></a>&#8288;<a href="https://kishorek.github.io/js-tutorial/"><picture><source media="(max-width: 368px)" srcset="assets/button-live-xs.svg"><source media="(max-width: 500px), (min-width: 680px) and (max-width: 799px)" srcset="assets/button-live-sm.svg"><source media="(min-width: 800px) and (max-width: 910px), (min-width: 1150px) and (max-width: 1260px)" srcset="assets/button-live-md.svg"><img src="assets/button-live.svg" alt="Try it live"></picture></a></p>
-
-<p><a href="https://github.com/kishorek/java-foundations"><picture><source media="(max-width: 368px)" srcset="assets/java-xs.svg"><source media="(max-width: 500px), (min-width: 680px) and (max-width: 799px)" srcset="assets/java-sm.svg"><source media="(min-width: 800px) and (max-width: 910px), (min-width: 1150px) and (max-width: 1260px)" srcset="assets/java-md.svg"><img src="assets/java.svg" alt="Java Foundations — Lessons, quizzes, and projects."></picture></a>&#8288;<a href="https://kishorek.github.io/java-foundations/"><picture><source media="(max-width: 368px)" srcset="assets/button-live-xs.svg"><source media="(max-width: 500px), (min-width: 680px) and (max-width: 799px)" srcset="assets/button-live-sm.svg"><source media="(min-width: 800px) and (max-width: 910px), (min-width: 1150px) and (max-width: 1260px)" srcset="assets/button-live-md.svg"><img src="assets/button-live.svg" alt="Try it live"></picture></a></p>
-
-<p><a href="https://github.com/kishorek/r2d2-sculta"><picture><source media="(max-width: 368px)" srcset="assets/r2d2-xs.svg"><source media="(max-width: 500px), (min-width: 680px) and (max-width: 799px)" srcset="assets/r2d2-sm.svg"><source media="(min-width: 800px) and (max-width: 910px), (min-width: 1150px) and (max-width: 1260px)" srcset="assets/r2d2-md.svg"><img src="assets/r2d2.svg" alt="R2-D2 — A watertight R2-D2, modeled in code."></picture></a>&#8288;<a href="https://medium.com/@kishorek/building-r2-d2-3d-model-using-ai-coding-agents-d95e64ab0395"><picture><source media="(max-width: 368px)" srcset="assets/button-read-xs.svg"><source media="(max-width: 500px), (min-width: 680px) and (max-width: 799px)" srcset="assets/button-read-sm.svg"><source media="(min-width: 800px) and (max-width: 910px), (min-width: 1150px) and (max-width: 1260px)" srcset="assets/button-read-md.svg"><img src="assets/button-read.svg" alt="Read the write-up"></picture></a></p>
+<table>
+<tr>
+<td width="50%" valign="top"><a href="https://github.com/kishorek/hemoglyph"><img src="assets/hemoglyph.svg" alt="Hemoglyph — English and Tamil OCR in the browser." width="100%"></a><br><a href="https://kishorek.github.io/hemoglyph/"><sub>Live</sub></a></td>
+<td width="50%" valign="top"><a href="https://github.com/kishorek/bloodonnx"><img src="assets/bloodonnx.svg" alt="bloodonnx — An ONNX runtime in pure Blood." width="100%"></a><br>&nbsp;</td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="https://github.com/kishorek/tamil-tts-comparison"><img src="assets/tts.svg" alt="Tamil TTS — Five Tamil voices, side by side." width="100%"></a><br><a href="https://kishorek.github.io/tamil-tts-comparison/"><sub>Live</sub></a></td>
+<td width="50%" valign="top"><a href="https://github.com/kishorek/offline-tools"><img src="assets/offline.svg" alt="Offline Tools — Media tools. Files stay in the tab." width="100%"></a><br><a href="https://kishorek.github.io/offline-tools/"><sub>Live</sub></a></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="https://github.com/kishorek/js-tutorial"><img src="assets/js.svg" alt="JS Tutorial — HTML, CSS, and JavaScript in two languages." width="100%"></a><br><a href="https://kishorek.github.io/js-tutorial/"><sub>Live</sub></a></td>
+<td width="50%" valign="top"><a href="https://github.com/kishorek/java-foundations"><img src="assets/java.svg" alt="Java Foundations — Lessons, quizzes, and projects." width="100%"></a><br><a href="https://kishorek.github.io/java-foundations/"><sub>Live</sub></a></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="https://github.com/kishorek/r2d2-sculta"><img src="assets/r2d2.svg" alt="R2-D2 — A watertight R2-D2, modeled in code." width="100%"></a><br><a href="https://medium.com/@kishorek/building-r2-d2-3d-model-using-ai-coding-agents-d95e64ab0395"><sub>Write-up</sub></a></td>
+<td width="50%" valign="top"><a href="https://github.com/kishorek/run.sh"><img src="assets/terminal.svg" alt="run.sh — Start, stop, and restart local services." width="100%"></a><br>&nbsp;</td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="https://github.com/kishorek/lan-utils"><img src="assets/lan.svg" alt="LAN Utils — Chat across the local network." width="100%"></a><br><a href="https://kishorek.github.io/lan-utils/"><sub>Live</sub></a></td>
+<td width="50%" valign="top"><a href="https://github.com/kishorek/samsung-tv-remote"><img src="assets/tv.svg" alt="TV Remote — A remote for Samsung TVs." width="100%"></a><br>&nbsp;</td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="https://github.com/kishorek/India-Codes"><img src="assets/india.svg" alt="India Codes — PIN, STD, and RTO codes for India." width="100%"></a><br>&nbsp;</td>
+<td width="50%" valign="top"><a href="https://github.com/kishorek/Free-Tamil-Ebooks"><img src="assets/ebooks.svg" alt="Tamil Ebooks — An iOS reader for free Tamil books." width="100%"></a><br>&nbsp;</td>
+</tr>
+</table>
 
 ### Skills and tech stack
 
